@@ -1,2 +1,6 @@
 console.log("hello")
+<<<<<<< HEAD
 console.log("hiii")
+=======
+hiii
+>>>>>>> master
